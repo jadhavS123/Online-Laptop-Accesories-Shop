@@ -1,0 +1,71 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+ 
+ header {
+    background-color: grey;
+    color: white;
+    padding: 7px;
+    /* display: flex;
+    justify-content: space-between; */
+    position: fixed;
+    width: 100%;
+    top: 0px;
+  }
+  header a{
+    position: relative;
+    left: 1350px;
+    bottom: 25px;
+    color: aliceblue;
+
+  }
+  header a:hover{
+  color: skyblue;
+  }
+
+.cart-container {
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+  text-align: right;
+}
+
+
+.remove-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  margin-left: 10px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn{
+  height: 50px;
+  margin-left: 700px;
+  width: 100px;
+  background-color: greenyellow;
+  color: red;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}

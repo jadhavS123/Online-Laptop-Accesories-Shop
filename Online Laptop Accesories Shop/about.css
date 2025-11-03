@@ -1,0 +1,38 @@
+.about div{
+    height: 300px;
+    width: 650px;
+    /* background-color: red; */
+    position: absolute;
+    top: 200px;
+    right:500px ;
+    color: yellow;
+    font-size: 25px;
+    text-shadow:1px 1px 0px black;
+    box-shadow: 1.5px 2px 2px 1px red;
+    
+}
+.about img{
+    height: 710px;
+    width: 100%;
+  /* opacity: 0.8; */
+    
+}
+.about h1{
+    margin-left: 200px;
+    margin-top: -50px;
+    color: red;
+    font-size: 40px;
+    font-weight: 800;
+    text-shadow: 1px 0px 2px black;
+}
+.about button{
+    position: relative;
+    top: -200px;
+    left: 1050px;
+    padding: 10px;
+    border-radius: 30%;
+    font-size: 20px;
+    background-color: red;
+    cursor: pointer;
+    text-shadow: 1px 0px 1px black;
+}
